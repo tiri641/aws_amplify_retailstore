@@ -1,7 +1,7 @@
 import type { Schema } from "../../../amplify/data/resource";
 import { generateClient } from 'aws-amplify/api';
 
-const SOURCE_BUCKET_URL = '<insert CloudFront URL here>';
+const SOURCE_BUCKET_URL = 'https://d18jmxqxv2e404.cloudfront.net';
 
 import categories from "./categories.json";
 import products from "./products.json";
